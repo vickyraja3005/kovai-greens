@@ -4,12 +4,12 @@ import { newOrder } from "../constants/constants";
 
 export class OrdersPage extends CommonPage {
 
-    newOrderButton : Locator
-    customerName : Locator
-    deliveryDate : Locator
-    product : Locator
-    saveOrder : Locator
-    successMessage : Locator
+    newOrderButton: Locator
+    customerName: Locator
+    deliveryDate: Locator
+    product: Locator
+    saveOrder: Locator
+    successMessage: Locator
 
     constructor(page: Page) {
         super(page)

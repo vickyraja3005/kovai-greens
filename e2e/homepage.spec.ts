@@ -4,7 +4,7 @@ import { test } from "../src/config/fixtures"
 
 // npx playwright test e2e --project=chromium --headed
 // npx playwright test -g "Verifying Growing Batches Page Planned Status Total Record Validations" --project=chromium --headed
-// npx playwright test tests/login.spec.ts --project=chromium --headed
+// npx playwright test e2e/ordersPage.spec.ts --project=chromium --headed
 
 test.describe('Home Page Validations', async () => {
 
