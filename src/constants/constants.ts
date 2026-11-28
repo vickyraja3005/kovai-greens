@@ -26,6 +26,10 @@ export const sideBarMenuItems = {
     products: {
         locator: 'app-span-2-products-FARM OPERATIONS',
         expectedURL: 'https://kovai-greens.vercel.app/products'
+    },
+    orders: {
+        locator: 'app-span-2-orders-BUSINESS',
+        expectedURL: 'https://kovai-greens.vercel.app/orders'
     }
 }
 
@@ -78,6 +82,13 @@ export const enum newProduct {
     productSellingPrice = '100',
     productLowStockAlert = '5',
     productStorageInstruction = 'Testing instructions',
-    productPriceOne='99',
-    productPriceTwo='199'
+    productPriceOne = '99',
+    productPriceTwo = '199'
+}
+
+// NEW ORDER CREATION TEST DATA
+export const enum newOrder {
+    customerName = "Vigneshkumar",
+    deliveryDate = "15-12-2026",
+    productName = "Green Peas"
 }
